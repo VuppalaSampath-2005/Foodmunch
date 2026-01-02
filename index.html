@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Food Munch | Delicious Food</title>
+
+    <!-- Bootstrap -->
+    <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css">
+
+    <!-- Font Awesome -->
+    <script src="https://kit.fontawesome.com/d1c2ea8b80.js"></script>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-light bg-white fixed-top shadow-sm">
+    <div class="container">
+        <a class="navbar-brand" href="#">
+            <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/food-munch-img.png"
+                class="food-munch-logo">
+        </a>
+        <div class="navbar-nav ml-auto">
+            <a class="nav-link" href="#wcuSection">Why Us</a>
+            <a class="nav-link" href="#exploreMenuSection">Menu</a>
+            <a class="nav-link" href="#followUsSection">Follow</a>
+        </div>
+    </div>
+</nav>
+
+<!-- HERO SECTION -->
+<section class="hero-section">
+    <div class="hero-overlay">
+        <div class="hero-content text-center">
+            <h1>Delicious Food Anytime</h1>
+            <p>Eat Smart. Eat Healthy.</p>
+            <button class="btn btn-warning" onclick="scrollToSection('wcuSection')">View Menu</button>
+            <button class="btn btn-outline-light ml-2">Order Now</button>
+        </div>
+    </div>
+</section>
+
+<!-- WHY CHOOSE US -->
+<section class="wcu-section" id="wcuSection">
+    <div class="container text-center">
+        <h2 class="section-title">Why Choose Us?</h2>
+        <p class="section-subtitle">Quality food, fast delivery & best offers</p>
+
+        <div class="row mt-4">
+            <div class="col-md-4">
+                <div class="info-card">
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/food-serve.png">
+                    <h5>Quality Service</h5>
+                    <p>Perfectly packed food at your doorstep.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="info-card">
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/fruits-img.png">
+                    <h5>Fresh Ingredients</h5>
+                    <p>Farm fresh and organic products.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="info-card">
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/offers-img.png">
+                    <h5>Best Offers</h5>
+                    <p>Up to 50% OFF on online orders.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- EXPLORE MENU -->
+<section class="explore-menu-section" id="exploreMenuSection">
+    <div class="container text-center">
+        <h2 class="section-title">Explore Menu</h2>
+
+        <div class="row mt-4">
+            <div class="col-md-3" onclick="showFoodItems('Non-Veg Starters')">
+                <div class="menu-card">
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-ginger-fried-img.png">
+                    <h6>Non-Veg Starters</h6>
+                    <span>View All →</span>
+                </div>
+            </div>
+
+            <div class="col-md-3" onclick="showFoodItems('Veg Starters')">
+                <div class="menu-card">
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-veg-starters-img.png">
+                    <h6>Veg Starters</h6>
+                    <span>View All →</span>
+                </div>
+            </div>
+
+            <div class="col-md-3" onclick="showFoodItems('Main Course')">
+                <div class="menu-card">
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-hyderabadi-biryani-img.png">
+                    <h6>Main Course</h6>
+                    <span>View All →</span>
+                </div>
+            </div>
+
+            <div class="col-md-3" onclick="showFoodItems('Desserts')">
+                <div class="menu-card">
+                    <img src="https://d2clawv67efefq.cloudfront.net/ccbp-responsive-website/em-coffee-bourbon-img.png">
+                    <h6>Desserts</h6>
+                    <span>View All →</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- FOOD ITEMS -->
+<section class="food-items-section d-none" id="foodItemsSection">
+    <div class="container text-center">
+        <h2 id="foodTitle" class="section-title"></h2>
+        <div class="row mt-4" id="foodItemsContainer"></div>
+    </div>
+</section>
+
+<!-- FOLLOW US -->
+<section class="follow-us-section" id="followUsSection">
+    <h2 class="section-title">Follow Us</h2>
+    <div class="social-icons">
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-facebook"></i>
+    </div>
+</section>
+
+<!-- JS -->
+<script src="script.js"></script>
+</body>
+</html>
